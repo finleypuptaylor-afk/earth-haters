@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231c">
+  <meta name="description" content="Play Earth Haters in your browser. Build a factory, connect your machines, and watch the world change. No installation needed.">
+  <meta property="og:title" content="Earth Haters — Play in your browser">
+  <meta property="og:description" content="Your patch of prairie. Your industrial empire.">
+  <meta property="og:image" content="assets/prairie.png">
+  <title>Earth Haters — Play in your browser</title>
+  <link rel="icon" href="play/index.icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <div id="site">
+    <header class="nav wrap">
+      <a class="wordmark" href="./" aria-label="Earth Haters home"><span class="brand-mark" aria-hidden="true">EH</span>EARTH HATERS<span class="edition">BROWSER EDITION</span></a>
+      <nav aria-label="Main navigation"><a href="#the-game">The game</a><a href="#how-to-play">How to play</a><button class="nav-play" data-play>Play now <span aria-hidden="true">↗</span></button></nav>
+    </header>
+    <main>
+      <section class="hero wrap" aria-labelledby="title">
+        <img class="hero-image" src="assets/prairie.png" alt="Golden prairie grass under a vivid pink and orange sunset in Earth Haters" fetchpriority="high" width="1600" height="1000">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="live-dot"></span> A FIRST-PERSON FACTORY TYCOON</p>
+          <h1 id="title">EARTH<br>HATERS<span class="title-dot">.</span></h1>
+          <p class="hero-copy">Your patch of prairie.<br>Your industrial empire.</p>
+          <div class="hero-actions"><button class="button play-button" data-play><span class="triangle" aria-hidden="true">▶</span> Play in browser <span aria-hidden="true">↗</span></button><span class="install-note">No install.<br>Keyboard &amp; mouse.</span></div>
+        </div>
+        <div class="hero-bottom"><span>START SMALL. BUILD SOMETHING BIG.</span><span>VERSION 0.10.0 <span class="separator">/</span> FREE TO PLAY</span></div>
+      </section>
+      <section class="intro wrap" id="the-game">
+        <p class="eyebrow">THE LAND IS YOURS TO CHANGE</p>
+        <div><h2>Build your business.<br>Change the world.</h2><p>Start at your home on the plains. Earn your first cash, buy machines on amazan, and connect them into a working factory. Pump oil, refine it, sell it, and keep expanding.</p></div>
+      </section>
+      <section class="features wrap" aria-label="Game features">
+        <article><span class="feature-number">01 / BUILD</span><h3>From pumpjack to empire.</h3><p>Place machines, connect iron pipes, and turn crude oil into a growing business.</p></article>
+        <article><span class="feature-number">02 / EXPLORE</span><h3>A world beyond the factory.</h3><p>Rolling plains, a home of your own, locals, and skies that change from sunrise to sunset.</p></article>
+        <article><span class="feature-number">03 / SURVIVE</span><h3>Your choices leave a mark.</h3><p>Pollution builds as production grows. Maintain your machines and keep the factory running after dark.</p></article>
+      </section>
+      <section class="gallery wrap" aria-label="Latest game update">
+        <figure><img src="assets/home.png" alt="The updated farmhouse interior with oak flooring, curtains, a bed, kitchenette and amazan computer" width="1440" height="1000" loading="lazy"><figcaption>A better place to start.<span>THE HOMESTEAD</span></figcaption></figure>
+        <figure><img src="assets/people.png" alt="Locals and protesters with casual T-shirts, jeans and updated haircuts" width="1440" height="1000" loading="lazy"><figcaption>A little more life on the plains.<span>MEET THE LOCALS</span></figcaption></figure>
+      </section>
+      <section class="how wrap" id="how-to-play">
+        <div class="how-heading"><p class="eyebrow">GET YOUR BOOTS ON THE GROUND</p><h2>Jump in.<br>Figure it out.</h2><p>Start a new world, meet the locals, then find the computer in your house to buy your first machines.</p><button class="button" data-play>Start playing <span aria-hidden="true">↗</span></button></div>
+        <div class="controls" aria-label="Default game controls">
+          <div><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><p>Move around</p></div>
+          <div><span><kbd>SPACE</kbd></span><p>Jump</p></div>
+          <div><span><kbd>F</kbd></span><p>Use the house computer</p></div>
+          <div><span><kbd>R</kbd></span><p>Inventory &amp; building</p></div>
+          <div><span><kbd>/</kbd></span><p>Beg near a local</p></div>
+          <div><span><kbd>ESC</kbd></span><p>Settings, saves &amp; multiplayer</p></div>
+        </div>
+      </section>
+      <section class="notes wrap" aria-label="Before you play">
+        <div><h3>Pick up where you left off.</h3><p>Your world auto-saves every 30 seconds. Find its save number in Settings and reuse it in another tab of this site, in the same browser on the same device.</p><p class="small">This site has separate saves from itch.io. Keep using the same site to continue your world.</p></div>
+        <div><h3>Made for a desktop browser.</h3><p>Use a keyboard and mouse in a browser with WebGL 2. Graphics, grass distance, shadows and particles can all be adjusted in Settings.</p><p class="small">The first launch loads the game’s assets and may take a moment. Click inside the game to capture the mouse; Esc opens Settings.</p></div>
+      </section>
+    </main>
+    <footer class="wrap"><a class="wordmark" href="./">EARTH HATERS</a><span>V0.10.0 · BUILT TO KEEP GROWING.</span><div><a href="play/CREDITS.txt">Credits</a><a href="play/ACKNOWLEDGMENTS.txt">Licenses</a><a href="https://github.com/finleypuptaylor-afk/earth-haters">GitHub</a></div></footer>
+  </div>
+  <section id="game-shell" hidden aria-label="Earth Haters game">
+    <div class="game-bar"><span class="wordmark">EARTH HATERS <small>V0.10.0</small></span><div><button id="fullscreen">Fullscreen</button><button id="leave-game">Back to site</button></div></div>
+    <div id="game-mount"></div>
+  </section>
+</body>
+</html>

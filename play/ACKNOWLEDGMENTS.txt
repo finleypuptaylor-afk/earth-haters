@@ -1,0 +1,41 @@
+EARTH HATERS — LICENSES & ACKNOWLEDGMENTS
+
+Oil Pumpjack - Animated
+Oil Pumpjack - Animated by Felnev (@felhamard), licensed under CC BY 4.0.
+Creator Url: https://sketchfab.com/felhamard
+Source Url: https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5
+License: CC BY 4.0
+License Url: https://creativecommons.org/licenses/by/4.0/
+Changes: Downloaded as Sketchfab converted GLB with 1K textures; renamed pumpjack.glb. No geometry modifications. Uniform runtime placement width: 10.2 meters.
+
+CAT G3516H Natural Gas Engine
+CAT G3516H Natural Gas Engine by Homo Urbanus (@flatform), licensed under CC BY 4.0.
+Creator Url: https://sketchfab.com/flatform
+Source Url: https://sketchfab.com/3d-models/cat-g3516h-natural-gas-engine-b64acd62fa2b4b19af344003c3645e41
+License: CC BY 4.0
+License Url: https://creativecommons.org/licenses/by/4.0/
+Changes: User-supplied GLB renamed Engine.glb; no geometry modifications. Uniform runtime placement width: 4.8 meters.
+Upstream Source Url: https://grabcad.com/library/g3516h-1
+Upstream Notes: Sketchfab description attributes the original CAD shrinkwrap to CAT and links to the GrabCAD source.
+
+Oil Tank
+Oil Tank by Emanuel (@thismanuel), licensed under CC BY 4.0.
+Creator Url: https://sketchfab.com/thismanuel
+Source Url: https://sketchfab.com/3d-models/oil-tank-ac8a5f6c20e94ef782fb30834c9988b2
+License: CC BY 4.0
+License Url: https://creativecommons.org/licenses/by/4.0/
+Changes: User-supplied GLB renamed tank.glb; no geometry modifications.
+NoAI: Source page prohibits use in datasets, development of, or inputs to generative AI programs.
+
+Godot WebRTC Native 1.2.2
+Godot Engine contributors
+Creator Url: https://github.com/godotengine/webrtc-native
+Source Url: https://github.com/godotengine/webrtc-native/releases/tag/1.2.2-stable
+License: MIT (WebRTC Native); MPL-2.0 (libdatachannel); BSD-3-Clause (usrsctp)
+License Url: https://github.com/godotengine/webrtc-native/blob/master/LICENSE.txt
+Changes: Official unmodified GDExtension binaries for native player-hosted WebRTC; browser uses built-in WebRTC.
+Full upstream WebRTC Native, libdatachannel and usrsctp licenses are preserved in addons/webrtc_native/ and copied to release license notices. Source: https://github.com/godotengine/webrtc-native and https://github.com/paullouisageneau/libdatachannel
+
+Godot Engine — MIT License
+https://godotengine.org/license/
+See GODOT-LICENSE.txt included with the download.
